@@ -19,26 +19,26 @@ These are the most popular applications:
 
 Once Jackett is installed and started. Open http://127.0.0.1:9117/ on your browser and you should see this dashboard:
 
-<img width="1366" height="613" alt="jackett_1" src="https://github.com/user-attachments/assets/f66fcf04-ac7c-411d-ad23-f140a6b383ec" />
+<img alt="jackett_1" src="https://github.com/user-attachments/assets/f66fcf04-ac7c-411d-ad23-f140a6b383ec" />
 
 The next step is to add your favorite torrent sites. Click the `Add indexer` button. This open a new dialog with list of indexers.
 
-<img width="1366" height="613" alt="jackett_1_1" src="https://github.com/user-attachments/assets/4c01ac82-ca34-44da-ae46-8e78f16f0a97" />
-<img width="1366" height="643" alt="jackett_2" src="https://github.com/user-attachments/assets/847b16a0-20dc-4039-9e36-edf71d431f96" />
+<img alt="jackett_1_1" src="https://github.com/user-attachments/assets/4c01ac82-ca34-44da-ae46-8e78f16f0a97" />
+<img alt="jackett_2" src="https://github.com/user-attachments/assets/847b16a0-20dc-4039-9e36-edf71d431f96" />
 
 TorrentSearch only supports public indexers, so you can filter the list by clicking `Show all` menu button under the `Type` column and choosing `Public`.
 
-<img width="1366" height="643" alt="jackett_2" src="https://github.com/user-attachments/assets/f60013d3-3d01-49b5-9c30-3bd199d83228" />
-<img width="1366" height="643" alt="jackett_3" src="https://github.com/user-attachments/assets/b1225c1a-3037-4cb8-94e3-664f203d5d50" />
+<img alt="jackett_2" src="https://github.com/user-attachments/assets/f60013d3-3d01-49b5-9c30-3bd199d83228" />
+<img alt="jackett_3" src="https://github.com/user-attachments/assets/b1225c1a-3037-4cb8-94e3-664f203d5d50" />
 
 Select the indexer/s you would like to add then scroll to bottom and click `Add selected` button. Once you're done the dashboard should look like this.
 
-<img width="1366" height="643" alt="jackett_6" src="https://github.com/user-attachments/assets/45179b67-17b5-4feb-b2a2-73a5a3bfeec3" />
+<img alt="jackett_6" src="https://github.com/user-attachments/assets/45179b67-17b5-4feb-b2a2-73a5a3bfeec3" />
 
 Before adding it to TorrentSearch make sure the indexer is working. For that, you can perform a test manual search.
 
-<img width="1366" height="613" alt="jackett_5" src="https://github.com/user-attachments/assets/8c368288-7156-4721-8449-bab52b366ecd" />
-<img width="1366" height="643" alt="jackett_5_1" src="https://github.com/user-attachments/assets/2d71b257-7e95-465f-8c2b-5fa11e9a2150" />
+<img alt="jackett_5" src="https://github.com/user-attachments/assets/8c368288-7156-4721-8449-bab52b366ecd" />
+<img alt="jackett_5_1" src="https://github.com/user-attachments/assets/2d71b257-7e95-465f-8c2b-5fa11e9a2150" />
 
 ## Adding to TorrentSearch
 
@@ -64,7 +64,7 @@ You will see a `New provider screen`. Now, on your PC you have to copy indexer U
 >
 > `http://<PC IP address>:9117/api/v2.0/indexers/linuxtracker/results/torznab/`
 
-<img width="1366" height="643" alt="jackett_6" src="https://github.com/user-attachments/assets/ceaa8576-fd00-4edc-8747-2d6888822308" />
+<img alt="jackett_6" src="https://github.com/user-attachments/assets/ceaa8576-fd00-4edc-8747-2d6888822308" />
 <img src="https://github.com/user-attachments/assets/f397bf55-6395-4a7b-bf52-cd4fbaa15f73" width="30%" />
 
 If the indexer is specializes in only one category you can select in `Category` field otherwise leave it to default i.e. `All`.
@@ -80,5 +80,5 @@ When you're done, enable it and perform a search to see if it works or not.
 
 If the search doesn’t return any results, first check whether Jackett is running on your PC. If it is, review the Jackett logs in your terminal or through its Web UI for any error messages. If the issue persists, open an [issue](https://github.com/prajwalch/TorrentSearch/issues).
 
-<img width="932" height="642" alt="Screenshot_20250902_153815" src="https://github.com/user-attachments/assets/c07286e4-5963-4853-a036-b4e25b515c40" />
-<img width="1366" height="643" alt="Screenshot 2025-09-02 at 15-39-17 Jackett" src="https://github.com/user-attachments/assets/aadf98cf-20ad-412e-a230-213b39e652c4" />
+<img alt="Screenshot_20250902_153815" src="https://github.com/user-attachments/assets/c07286e4-5963-4853-a036-b4e25b515c40" />
+<img alt="Screenshot 2025-09-02 at 15-39-17 Jackett" src="https://github.com/user-attachments/assets/aadf98cf-20ad-412e-a230-213b39e652c4" />
