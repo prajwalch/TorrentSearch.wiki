@@ -1,6 +1,4 @@
-Welcome to the TorrentSearch wiki!
-
-TorrentSearch comes with a few built-in search providers. Although these are often sufficient for most users, those who wish to perform searches at a wider array of sites have the option of installing Torznab compatible search provider.
+TorrentSearch comes with a few built-in search providers. Although these are often sufficient for most users, those who wish to perform searches at a wider array of sites have the option of adding Torznab compatible search provider.
 
 ## What is Torznab ?
 
@@ -10,7 +8,7 @@ There are several application compatible with this specification. Its goal is to
 
 These are the most popular applications:
 
-- [Jackett](https://github.com/Jackett/Jackett): (recommended). It supports more than 500 torrent sites and has the biggest user base.
+- [Jackett](https://github.com/Jackett/Jackett). It supports more than 500 torrent sites and has the biggest user base.
 - [Prowlarr](https://github.com/Prowlarr/Prowlarr): It supports the same sites as Jackett but with more modern UI.
 - [NZB Hydra](https://github.com/theotherp/nzbhydra2): It includes more features but supports less torrent sites.
 - [Cardigann](https://github.com/cardigann/cardigann): Some sites still work, but it is no longer maintained.
