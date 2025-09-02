@@ -72,9 +72,15 @@ You will see a `New provider screen`. Now, on your PC you have to copy indexer U
 If the indexer is specializes in only one category you can select in `Category` field otherwise leave it to default i.e. `All`.
 The `Safety status` field lets TorrentSearch to know whether the indexer is safe or not. If you select the `Unsafe` it will be automatically disabled when you turned off `Enabled NSFW mode`.
 
-When you're done, enable it and perform search to see if it works or not.
+If the indexer specializes in only one category, you can select it in the `Category` field; otherwise, leave it set to the default (`All`).
+The `Safety status` field tells TorrentSearch whether the indexer is safe or not. If you select `Unsafe`, the indexer will be automatically disabled when you turn off `Enable NSFW mode`.
 
-<img src="https://github.com/user-attachments/assets/f397bf55-6395-4a7b-bf52-cd4fbaa15f73" width="30%" />
-<img src="https://github.com/user-attachments/assets/f397bf55-6395-4a7b-bf52-cd4fbaa15f73" width="30%" />
-![ts_5](https://github.com/user-attachments/assets/b3a3b979-9273-4a38-8754-f45c86dd98d1)
-![ts_6](https://github.com/user-attachments/assets/ddd534e1-538c-46d0-8a09-9279f576153e)
+When you're done, enable it and perform a search to see if it works or not.
+
+<img src="https://github.com/user-attachments/assets/b3a3b979-9273-4a38-8754-f45c86dd98d1" width="30%" />
+<img src="https://github.com/user-attachments/assets/ddd534e1-538c-46d0-8a09-9279f576153e" width="30%" />
+
+If the search doesn’t return any results, first check whether Jackett is running on your PC. If it is, review the Jackett logs in your terminal or through its Web UI for any error messages. If the issue persists, open an [issue](https://github.com/prajwalch/TorrentSearch/issues).
+
+<img width="932" height="642" alt="Screenshot_20250902_153815" src="https://github.com/user-attachments/assets/c07286e4-5963-4853-a036-b4e25b515c40" />
+<img width="1366" height="643" alt="Screenshot 2025-09-02 at 15-39-17 Jackett" src="https://github.com/user-attachments/assets/aadf98cf-20ad-412e-a230-213b39e652c4" />
