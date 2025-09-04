@@ -8,8 +8,8 @@ Go to `Settings > Search providers`
 Long-press a Torznab search provider in the list to open the context menu. From there, select `Delete` to remove it, or `Edit configuration` to modify its settings.
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/46d6c753-9a8d-49a6-ac4c-983f7521dac4" width="30%" />
-<img src="https://github.com/user-attachments/assets/ddfb3c41-9064-488e-a006-b30c5bb7da24" width="30%" />
+<img src="https://github.com/user-attachments/assets/542396c2-83ab-4b61-8d28-a2e3ba3151b1" width="30%" />
+<img src="https://github.com/user-attachments/assets/6900e238-c35a-4b80-bacb-bcb8ab197e52" width="30%" />
 </div>
 
-Once you’ve made your changes, click `Save` to finish.
+Once you’ve made your changes, click `Update` to finish.
